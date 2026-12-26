@@ -14,15 +14,10 @@ Soy ingeniero en Sistemas de Información en Guayaquil, Ecuador. Desarrollo apli
 
 ## Proyectos destacados
 
-### [Portafolio profesional](https://cusmegoat.github.io/)
-
-Sitio en Astro y TypeScript que reúne mi experiencia y casos de aplicaciones móviles, automatización y desarrollo web. El repositorio incluye el flujo de CI/CD que publica el sitio en GitHub Pages.
-
-[Ver el código](https://github.com/CusmeGoat/cusmegoat.github.io)
-
-### [Aplicación para una asociación](https://github.com/CusmeGoat/asociacion-app)
-
-Proyecto con una aplicación móvil en Flutter y un backend en FastAPI. Incluye autenticación, roles y anuncios para socios.
+<p>
+  <a href="https://github.com/CusmeGoat/cusmegoat.github.io"><img src="./assets/projects/portafolio.svg" width="384" alt="Ver código del portafolio profesional. Proyectos web, móviles y de DevOps. Astro, TypeScript y GitHub Actions."></a>
+  <a href="https://github.com/CusmeGoat/asociacion-app"><img src="./assets/projects/asociacion.svg" width="384" alt="Ver código de Asociación App. Anuncios para socios con acceso según el rol. Flutter, FastAPI y PostgreSQL."></a>
+</p>
 
 ## Tecnologías
 

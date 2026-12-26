@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="262" viewBox="0 0 384 262" role="img" aria-labelledby="title description">
+  <title id="title">Portafolio profesional</title>
+  <desc id="description">Mis proyectos de desarrollo web, aplicaciones móviles y automatización de despliegues. Astro · TypeScript · GitHub Actions.</desc>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; }
+    .card { fill: #f4f8fd; stroke: #cddceb; }
+    .heading { fill: #152e4c; font-size: 21px; font-weight: 700; }
+    .summary { fill: #40566f; font-size: 15px; }
+    .tech { fill: #284767; font-size: 13px; font-weight: 600; }
+    .link { fill: #135fa5; font-size: 14px; font-weight: 600; }
+    .arrow { stroke: #135fa5; }
+    .divider { stroke: #d2dfed; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #10213a; stroke: #29466c; }
+      .heading { fill: #f0f6ff; }
+      .summary { fill: #c1d2e7; }
+      .tech { fill: #deebfc; }
+      .link { fill: #79cfff; }
+      .arrow { stroke: #79cfff; }
+      .divider { stroke: #2c4669; }
+      .astro { fill: #f6f8ff; }
+      .actions { fill: #58b6ff; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="70%" r="68%">
+      <stop stop-color="#214f94"/>
+      <stop offset="1" stop-color="#091b3c"/>
+    </radialGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r=".9" fill="#67b4ff" opacity=".32"/>
+    </pattern>
+    <clipPath id="artwork">
+      <path d="M1 112V19A15 15 0 0 1 16 4h352a15 15 0 0 1 15 15v93Z"/>
+    </clipPath>
+  </defs>
+  <rect class="card" x=".5" y="3.5" width="383" height="255" rx="16"/>
+    <g clip-path="url(#artwork)">
+      <rect width="384" height="112" fill="url(#sky)"/>
+      <rect width="384" height="112" fill="url(#grid)"/>
+      <g fill="none" stroke="#89caff">
+        <ellipse cx="192" cy="61" rx="151" ry="42" stroke-opacity=".31" transform="rotate(-9 192 61)"/>
+        <ellipse cx="192" cy="61" rx="125" ry="61" stroke-opacity=".19" transform="rotate(10 192 61)"/>
+      </g>
+      <g fill="#a7eaff">
+        <circle cx="65" cy="54" r="2.2"/>
+        <circle cx="321" cy="63" r="1.8"/>
+        <path d="m89 15 1.6 5.4L96 22l-5.4 1.6L89 29l-1.6-5.4L82 22l5.4-1.6ZM299 80l1.3 4.7L305 86l-4.7 1.3L299 92l-1.3-4.7L293 86l4.7-1.3Z"/>
+      </g>
+      <rect x="117" y="20" width="156" height="90" rx="10" fill="#041738" opacity=".38"/>
+      <rect x="114" y="15" width="156" height="90" rx="10" fill="#0a1932" stroke="#86caff" stroke-width="1.5"/>
+      <path d="M115 32h154" stroke="#31588a"/>
+      <circle cx="125" cy="24" r="2.5" fill="#77d4ff"/>
+      <circle cx="133" cy="24" r="2.5" fill="#9da8ff"/>
+      <circle cx="141" cy="24" r="2.5" fill="#506d9f"/>
+      <rect x="167" y="22" width="51" height="4" rx="2" fill="#264a7c"/>
+      <svg x="158" y="33" width="68" height="68" viewBox="0 0 64 64">
+        <path d="M11 25 15 9l13 9a24 24 0 0 1 8 0l13-9 4 16v12c0 13-9 21-21 21S11 50 11 37V25Z" fill="none" stroke="#eaf3ff" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M17 27c4-4 10-4 15 0 5-4 11-4 15 0" fill="none" stroke="#eaf3ff" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="24" cy="35" r="4" fill="#63c7ff"/>
+        <circle cx="40" cy="35" r="4" fill="#63c7ff"/>
+        <path d="m28 43 4 5 4-5-4-3-4 3Z" fill="#eaf3ff"/>
+      </svg>
+      <g transform="rotate(-8 108 68)">
+        <rect x="85" y="52" width="47" height="34" rx="9" fill="#153e76" stroke="#619bef"/>
+        <path d="m101 64-5 5 5 5m15-10 5 5-5 5m-5-12-5 14" fill="none" stroke="#9de5ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(8 274 49)">
+        <rect x="250" y="32" width="53" height="32" rx="8" fill="#254380" stroke="#90b5ff"/>
+        <g fill="none" stroke-width="3" stroke-linecap="round">
+          <path d="M259 41h12m-12 7h21m-21 7h8" stroke="#9faeff"/>
+          <path d="M277 41h12m-3 7h7m-20 7h11" stroke="#87e6ff"/>
+        </g>
+      </g>
+      <path d="m235 77 4.5 21 4.9-6.1 6 6 3.4-3.4-5.9-6 6-4.2Z" fill="#f0f8ff" stroke="#143467" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+  <text class="heading" x="20" y="145">Portafolio profesional</text>
+  <text class="link" x="344" y="144" text-anchor="end">Ver código</text>
+  <path class="arrow" d="M352 144l10-10m0 9v-9h-9" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="summary" x="20" y="173">Mis proyectos de desarrollo web, aplicaciones</text>
+  <text class="summary" x="20" y="193">móviles y automatización de despliegues.</text>
+  <path class="divider" d="M20 211.5h344"/>
+  <g class="tech">
+    <svg x="17" y="223" width="22" height="22" viewBox="0 0 128 128">
+      <defs>
+      <linearGradient id="a" x1="882.997" x2="638.955" y1="27.113" y2="866.902" gradientTransform="scale(.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000014"/>
+      <stop offset="1" stop-color="#150426"/>
+      </linearGradient>
+      <linearGradient id="b" x1="1001.68" x2="790.326" y1="652.45" y2="1094.91" gradientTransform="scale(.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff1639"/>
+      <stop offset="1" stop-color="#ff1639" stop-opacity="0"/>
+      </linearGradient>
+      </defs>
+      <path class="astro" fill="url(#a)" d="M81.504 9.465c.973 1.207 1.469 2.836 2.457 6.09l21.656 71.136a90.079 90.079 0 0 0-25.89-8.765L65.629 30.28a1.833 1.833 0 0 0-3.52.004L48.18 77.902a90.104 90.104 0 0 0-26.003 8.778l21.758-71.14c.996-3.25 1.492-4.876 2.464-6.083a8.023 8.023 0 0 1 3.243-2.398c1.433-.575 3.136-.575 6.535-.575H71.72c3.402 0 5.105 0 6.543.579a7.988 7.988 0 0 1 3.242 2.402Zm0 0"/>
+      <path fill="#ff5d01" d="M84.094 90.074c-3.57 3.055-10.696 5.137-18.903 5.137-10.07 0-18.515-3.137-20.754-7.356-.8 2.418-.98 5.184-.98 6.954 0 0-.527 8.675 5.508 14.71a5.671 5.671 0 0 1 5.672-5.671c5.37 0 5.367 4.683 5.363 8.488v.336c0 5.773 3.527 10.719 8.543 12.805a11.62 11.62 0 0 1-1.172-5.098c0-5.508 3.23-7.555 6.988-9.938 2.989-1.894 6.309-4 8.594-8.222a15.513 15.513 0 0 0 1.875-7.41 15.55 15.55 0 0 0-.734-4.735Zm0 0"/>
+      <path fill="url(#b)" d="M84.094 90.074c-3.57 3.055-10.696 5.137-18.903 5.137-10.07 0-18.515-3.137-20.754-7.356-.8 2.418-.98 5.184-.98 6.954 0 0-.527 8.675 5.508 14.71a5.671 5.671 0 0 1 5.672-5.671c5.37 0 5.367 4.683 5.363 8.488v.336c0 5.773 3.527 10.719 8.543 12.805a11.62 11.62 0 0 1-1.172-5.098c0-5.508 3.23-7.555 6.988-9.938 2.989-1.894 6.309-4 8.594-8.222a15.513 15.513 0 0 0 1.875-7.41 15.55 15.55 0 0 0-.734-4.735Zm0 0"/>
+    </svg>
+    <text x="44" y="239">Astro</text>
+    <svg x="110" y="225.5" width="17" height="17" viewBox="0 0 128 128">
+      <path fill="#fff" d="M22.67 47h99.67v73.67H22.67z"/>
+      <path data-name="original" fill="#007acc" d="M1.5 63.91v62.5h125v-125H1.5zm100.73-5a15.56 15.56 0 017.82 4.5 20.58 20.58 0 013 4c0 .16-5.4 3.81-8.69 5.85-.12.08-.6-.44-1.13-1.23a7.09 7.09 0 00-5.87-3.53c-3.79-.26-6.23 1.73-6.21 5a4.58 4.58 0 00.54 2.34c.83 1.73 2.38 2.76 7.24 4.86 8.95 3.85 12.78 6.39 15.16 10 2.66 4 3.25 10.46 1.45 15.24-2 5.2-6.9 8.73-13.83 9.9a38.32 38.32 0 01-9.52-.1 23 23 0 01-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34 9.34 0 011.15-.73L82 101l3.59-2.08.75 1.11a16.78 16.78 0 004.74 4.54c4 2.1 9.46 1.81 12.16-.62a5.43 5.43 0 00.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48 16.48 0 01-3.43-6.25 25 25 0 01-.22-8c1.33-6.23 6-10.58 12.82-11.87a31.66 31.66 0 019.49.26zm-29.34 5.24v5.12H56.66v46.23H45.15V69.26H28.88v-5a49.19 49.19 0 01.12-5.17C29.08 59 39 59 51 59h21.83z"/>
+    </svg>
+    <text x="134" y="239">TypeScript</text>
+    <svg x="232" y="224.5" width="19" height="19" viewBox="0 0 128 128">
+      <path class="actions" fill="#2088ff" d="M26.666 0C11.97 0 0 11.97 0 26.666c0 12.87 9.181 23.651 21.334 26.13v37.87c0 11.77 9.68 21.334 21.332 21.334h.195c1.302 9.023 9.1 16 18.473 16C71.612 128 80 119.612 80 109.334s-8.388-18.668-18.666-18.668c-9.372 0-17.17 6.977-18.473 16h-.195c-8.737 0-16-7.152-16-16V63.779a18.514 18.514 0 0 0 13.24 5.555h2.955c1.303 9.023 9.1 16 18.473 16 9.372 0 17.169-6.977 18.47-16h11.057c1.303 9.023 9.1 16 18.473 16 10.278 0 18.666-8.39 18.666-18.668C128 56.388 119.612 48 109.334 48c-9.373 0-17.171 6.977-18.473 16H79.805c-1.301-9.023-9.098-16-18.471-16s-17.171 6.977-18.473 16h-2.955c-6.433 0-11.793-4.589-12.988-10.672 14.58-.136 26.416-12.05 26.416-26.662C53.334 11.97 41.362 0 26.666 0zm0 5.334A21.292 21.292 0 0 1 48 26.666 21.294 21.294 0 0 1 26.666 48 21.292 21.292 0 0 1 5.334 26.666 21.29 21.29 0 0 1 26.666 5.334zm-5.215 7.541C18.67 12.889 16 15.123 16 18.166v17.043c0 4.043 4.709 6.663 8.145 4.533l13.634-8.455c3.257-2.02 3.274-7.002.032-9.045l-13.635-8.59a5.024 5.024 0 0 0-2.725-.777zm-.117 5.291 13.635 8.588-13.635 8.455V18.166zm40 35.168a13.29 13.29 0 0 1 13.332 13.332A13.293 13.293 0 0 1 61.334 80 13.294 13.294 0 0 1 48 66.666a13.293 13.293 0 0 1 13.334-13.332zm48 0a13.29 13.29 0 0 1 13.332 13.332A13.293 13.293 0 0 1 109.334 80 13.294 13.294 0 0 1 96 66.666a13.293 13.293 0 0 1 13.334-13.332zm-42.568 6.951a2.667 2.667 0 0 0-1.887.78l-6.3 6.294-2.093-2.084a2.667 2.667 0 0 0-3.771.006 2.667 2.667 0 0 0 .008 3.772l3.974 3.96a2.667 2.667 0 0 0 3.766-.001l8.185-8.174a2.667 2.667 0 0 0 .002-3.772 2.667 2.667 0 0 0-1.884-.78zm48 0a2.667 2.667 0 0 0-1.887.78l-6.3 6.294-2.093-2.084a2.667 2.667 0 0 0-3.771.006 2.667 2.667 0 0 0 .008 3.772l3.974 3.96a2.667 2.667 0 0 0 3.766-.001l8.185-8.174a2.667 2.667 0 0 0 .002-3.772 2.667 2.667 0 0 0-1.884-.78zM61.334 96a13.293 13.293 0 0 1 13.332 13.334 13.29 13.29 0 0 1-13.332 13.332A13.293 13.293 0 0 1 48 109.334 13.294 13.294 0 0 1 61.334 96zM56 105.334c-2.193 0-4 1.807-4 4 0 2.195 1.808 4 4 4s4-1.805 4-4c0-2.193-1.807-4-4-4zm10.666 0c-2.193 0-4 1.807-4 4 0 2.195 1.808 4 4 4s4-1.805 4-4c0-2.193-1.807-4-4-4zM56 108c.75 0 1.334.585 1.334 1.334 0 .753-.583 1.332-1.334 1.332-.75 0-1.334-.58-1.334-1.332 0-.75.585-1.334 1.334-1.334zm10.666 0c.75 0 1.334.585 1.334 1.334 0 .753-.583 1.332-1.334 1.332-.75 0-1.332-.58-1.332-1.332 0-.75.583-1.334 1.332-1.334z"/>
+      <path fill="#79b8ff" d="M109.334 90.666c-9.383 0-17.188 6.993-18.477 16.031a2.667 2.667 0 0 0-.265-.011l-2.7.09a2.667 2.667 0 0 0-2.578 2.751 2.667 2.667 0 0 0 2.752 2.578l2.7-.087a2.667 2.667 0 0 0 .097-.006C92.17 121.029 99.965 128 109.334 128c10.278 0 18.666-8.388 18.666-18.666s-8.388-18.668-18.666-18.668zm0 5.334a13.293 13.293 0 0 1 13.332 13.334 13.29 13.29 0 0 1-13.332 13.332A13.293 13.293 0 0 1 96 109.334 13.294 13.294 0 0 1 109.334 96z"/>
+    </svg>
+    <text x="258" y="239">GitHub Actions</text>
+  </g>
+</svg>
