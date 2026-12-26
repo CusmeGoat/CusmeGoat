@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="88" viewBox="0 0 124 88" role="img" aria-labelledby="title">
+  <title id="title">PL/SQL</title>
+  <style>
+    .tile { fill: #f4f8fd; stroke: #cddceb; }
+    .label { fill: #152e4c; }
+    .mark { color: #1673b2; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #10213a; stroke: #29466c; }
+      .label { fill: #edf5ff; }
+      .mark { color: #70cfff; }
+    }
+  </style>
+  <rect class="tile" x="0.5" y="2.5" width="123" height="83" rx="12"/>
+  <svg class="mark" x="44" y="11" width="36" height="36" viewBox="0 0 36 36">
+    <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+        <ellipse cx="15" cy="7" rx="12" ry="4.5"/>
+        <path d="M3 7v18c0 2.5 5.4 4.5 12 4.5M27 7v8M3 15c0 2.5 5.4 4.5 12 4.5"/>
+        <path d="m19 22-4 4 4 4m11-8 4 4-4 4m-4-10-3 12"/>
+      </g>
+  </svg>
+  <text class="label" x="62" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">PL/SQL</text>
+</svg>

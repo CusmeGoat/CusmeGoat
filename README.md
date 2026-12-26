@@ -26,6 +26,31 @@ Proyecto con una aplicación móvil en Flutter y un backend en FastAPI. Incluye 
 
 ## Tecnologías
 
-- **Aplicaciones** · Java, Spring Boot, Angular, TypeScript y APIs REST
-- **Datos** · Oracle SQL, PL/SQL, MongoDB y PostgreSQL
-- **Entrega** · Jenkins, GitLab CI/CD, Docker, Kubernetes y OpenShift 4
+**Aplicaciones**
+
+<p>
+  <img src="./assets/tech/java.svg" alt="Java" width="124" height="88">
+  <img src="./assets/tech/spring-boot.svg" alt="Spring Boot" width="124" height="88">
+  <img src="./assets/tech/angular.svg" alt="Angular" width="124" height="88">
+  <img src="./assets/tech/typescript.svg" alt="TypeScript" width="124" height="88">
+  <img src="./assets/tech/rest.svg" alt="APIs REST" width="124" height="88">
+</p>
+
+**Datos**
+
+<p>
+  <img src="./assets/tech/oracle-sql.svg" alt="Oracle SQL" width="124" height="88">
+  <img src="./assets/tech/plsql.svg" alt="PL/SQL" width="124" height="88">
+  <img src="./assets/tech/mongodb.svg" alt="MongoDB" width="124" height="88">
+  <img src="./assets/tech/postgresql.svg" alt="PostgreSQL" width="124" height="88">
+</p>
+
+**Entrega y despliegue**
+
+<p>
+  <img src="./assets/tech/jenkins.svg" alt="Jenkins" width="124" height="88">
+  <img src="./assets/tech/gitlab.svg" alt="GitLab CI/CD" width="124" height="88">
+  <img src="./assets/tech/docker.svg" alt="Docker" width="124" height="88">
+  <img src="./assets/tech/kubernetes.svg" alt="Kubernetes" width="124" height="88">
+  <img src="./assets/tech/openshift.svg" alt="OpenShift 4" width="124" height="88">
+</p>

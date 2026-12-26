@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="88" viewBox="0 0 124 88" role="img" aria-labelledby="title">
+  <title id="title">Oracle SQL</title>
+  <style>
+    .tile { fill: #f4f8fd; stroke: #cddceb; }
+    .label { fill: #152e4c; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #10213a; stroke: #29466c; }
+      .label { fill: #edf5ff; }
+    }
+  </style>
+  <rect class="tile" x="0.5" y="2.5" width="123" height="83" rx="12"/>
+  <svg x="43" y="10" width="38" height="38" viewBox="0 0 24 24" fill="#E1312A">
+    <path d="M16.412 4.412h-8.82a7.588 7.588 0 0 0-.008 15.176h8.828a7.588 7.588 0 0 0 0-15.176zm-.193 12.502H7.786a4.915 4.915 0 0 1 0-9.828h8.433a4.914 4.914 0 1 1 0 9.828z"/>
+  </svg>
+  <text class="label" x="62" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Oracle SQL</text>
+</svg>
