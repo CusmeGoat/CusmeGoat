@@ -1,6 +1,7 @@
 Devicon — https://github.com/devicons/devicon
 Java, Angular, TypeScript, MongoDB, PostgreSQL, Jenkins, GitLab, Kubernetes
 Project cards: Astro, TypeScript, GitHub Actions, Flutter, FastAPI, PostgreSQL
+Profile links: LinkedIn
 Source revision: 32fe1d3b3f36ad11f90ab94f7db59738139c2bf6
 
 The MIT License (MIT)

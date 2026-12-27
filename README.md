@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://cusmegoat.github.io/"><strong>Portafolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://cusmegoat.github.io/#proyectos">Casos de estudio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/jose-carlos-cusme-montenegro-a87b432b0/">LinkedIn</a>
+  <a href="https://cusmegoat.github.io/"><img src="./assets/links/portafolio.svg" alt="Portafolio" width="232" height="56"></a>
+  <a href="https://cusmegoat.github.io/#proyectos"><img src="./assets/links/casos-de-estudio.svg" alt="Casos de estudio" width="232" height="56"></a>
+  <a href="https://www.linkedin.com/in/jose-carlos-cusme-montenegro-a87b432b0/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" width="232" height="56"></a>
 </p>
 
 ## Sobre mí

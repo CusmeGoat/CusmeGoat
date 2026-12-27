@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="56" viewBox="0 0 232 56" role="img" aria-labelledby="title">
+  <title id="title">Casos de estudio</title>
+  <style>
+    text { font: 600 16px "Segoe UI", Arial, sans-serif; }
+    .button { fill: #f4f8fd; stroke: #bbd0e6; }
+    .label { fill: #152e4c; }
+    .arrow { stroke: #396b99; }
+    svg { color: #6551b4; }
+    @media (prefers-color-scheme: dark) {
+      .button { fill: #10213a; stroke: #345780; }
+      .label { fill: #f0f6ff; }
+      .arrow { stroke: #8dc9ff; }
+      svg { color: #b4a5ff; }
+    }
+  </style>
+  <rect class="button" x="3.5" y="3.5" width="225" height="49" rx="13"/>
+  <g transform="translate(21 16)" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10 22H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9l5 5v3M13 2v6h6M7 8h2M7 12h4"/>
+    <circle cx="16" cy="16" r="4.5"/>
+    <path d="m19.5 19.5 3.5 3.5"/>
+  </g>
+  <text class="label" x="56" y="33.5">Casos de estudio</text>
+  <path class="arrow" d="m198 33 11-11m-10 0h10v10" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
