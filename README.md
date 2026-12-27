@@ -10,7 +10,10 @@
 
 ## Sobre mí
 
-Soy ingeniero en Sistemas de Información en Guayaquil, Ecuador. Desarrollo aplicaciones empresariales con Java, Spring Boot y Angular. También trabajo en la integración de datos y en la automatización de despliegues con Jenkins y OpenShift.
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/sobre-mi-movil.svg">
+  <img src="./assets/sobre-mi.svg" alt="Soy ingeniero en Sistemas de Información en Guayaquil, Ecuador. Creo aplicaciones empresariales con Java, Spring Boot y Angular. Integro APIs REST y trabajo con Oracle y MongoDB. Automatizo despliegues con Jenkins y OpenShift.">
+</picture>
 
 ## Proyectos destacados
 

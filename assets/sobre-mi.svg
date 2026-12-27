@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="772" height="228" viewBox="0 0 772 228" role="img" aria-labelledby="title description">
+  <title id="title">Ingeniero en Sistemas de Información en Guayaquil, Ecuador</title>
+  <desc id="description">Creo aplicaciones empresariales con Java, Spring Boot y Angular. Integro APIs REST y trabajo con Oracle y MongoDB. Automatizo despliegues con Jenkins y OpenShift.</desc>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; }
+    .card { fill: #f4f8fd; stroke: #cddceb; }
+    .name { fill: #f4f9ff; font-size: 22px; font-weight: 700; }
+    .location { fill: #c8e7ff; font-size: 16px; font-weight: 500; }
+    .heading { fill: #152e4c; font-size: 17px; font-weight: 700; }
+    .summary { fill: #40566f; font-size: 15px; }
+    .divider { stroke: #cfdeee; }
+    .blue { color: #1264b5; }
+    .violet { color: #6551b4; }
+    .mint { color: #007a73; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #10213a; stroke: #29466c; }
+      .heading { fill: #f0f6ff; }
+      .summary { fill: #c1d2e7; }
+      .divider { stroke: #2c4669; }
+      .blue { color: #78ccff; }
+      .violet { color: #b4a5ff; }
+      .mint { color: #61deca; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="night" cx="86%" cy="75%" r="85%">
+      <stop stop-color="#19628a"/>
+      <stop offset=".4" stop-color="#153c74"/>
+      <stop offset="1" stop-color="#091b3c"/>
+    </radialGradient>
+    <pattern id="sky" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r=".9" fill="#71caff" opacity=".2"/>
+    </pattern>
+    <clipPath id="header">
+      <path d="M1 105V19A15 15 0 0 1 16 4h740a15 15 0 0 1 15 15v86Z"/>
+    </clipPath>
+  </defs>
+  <rect class="card" x=".5" y="3.5" width="771" height="221" rx="16"/>
+  <g clip-path="url(#header)">
+    <rect width="772" height="105" fill="url(#night)"/>
+    <rect width="772" height="105" fill="url(#sky)"/>
+    <g id="guayaquil" transform="translate(488 7)">
+      <g fill="#adf5ff">
+        <circle cx="30" cy="35" r="1.2"/>
+        <circle cx="116" cy="15" r="1.2"/>
+        <circle cx="242" cy="32" r="1.2"/>
+        <path d="m81 19 1.2 4.8L87 25l-4.8 1.2L81 31l-1.2-4.8L75 25l4.8-1.2Zm74 10 1 3.5 3.5 1-3.5 1-1 3.5-1-3.5-3.5-1 3.5-1Z"/>
+      </g>
+      <path d="M205 17 83 3h-4l126 17Zm6 0 73-12v24l-73-9Z" fill="#7ee7ff" opacity=".14"/>
+      <path d="M0 84q30-20 62-14t61-5q25-12 42-4 28-19 53-12 27 5 66-8v43Z" fill="#397fb5" opacity=".36"/>
+      <path d="M9 84V71h11V61h8v14h9V56h7v28m24 0V61h12V43h13v18h7V35h11v17h8V46h9v25h8V55h12v29" fill="#173c70" stroke="#4178ad" stroke-width="1"/>
+      <path d="M104 35v-9m-3 15h7m-7 6h7m-7 6h7m-7 6h7m-24-10h5m-5 6h5m33-3h3m-3 6h3M23 67h2" fill="none" stroke="#70bcf4" stroke-linecap="round" stroke-width="1.4"/>
+      <path d="M96 84V72h14v-7h9v-5h14v10h13V58h9v-6h14v32Z" fill="#0d284c"/>
+      <g transform="translate(52 57)" fill="none" stroke="#8dd9ff" stroke-linecap="round">
+        <circle r="23" stroke-width="1.5"/>
+        <circle r="19.5" opacity=".6"/>
+        <path d="M0-23V23M-23 0h46M-11.5-20l23 40m-31.5-31.5 40 23m-40 0 40-23m-31.5 31.5 23-40" opacity=".6"/>
+        <path d="M-11 27 0 0l11 27" stroke="#bce6ff" stroke-width="2"/>
+        <circle r="3.5" fill="#337ab3"/>
+        <g fill="#d2efff" stroke="none">
+          <circle cy="-23" r="2.1"/><circle cy="23" r="2.1"/>
+          <circle cx="-23" r="2.1"/><circle cx="23" r="2.1"/>
+          <circle cx="-11.5" cy="-20" r="2.1"/><circle cx="11.5" cy="-20" r="2.1"/>
+          <circle cx="-11.5" cy="20" r="2.1"/><circle cx="11.5" cy="20" r="2.1"/>
+          <circle cx="-20" cy="11.5" r="2.1"/><circle cx="-20" cy="-11.5" r="2.1"/>
+          <circle cx="20" cy="11.5" r="2.1"/><circle cx="20" cy="-11.5" r="2.1"/>
+        </g>
+      </g>
+      <path d="M198 49h20l-5-26h-10Z" fill="#deefff"/>
+      <path d="M201.9 29h12.2l1 5h-14.2Zm-2.1 11h16.4l1 5h-18.4Z" fill="#3c87d8"/>
+      <rect x="203" y="15" width="10" height="7" rx="1.5" fill="#fff0ab"/>
+      <path d="m201 15 7-6 7 6ZM199 21h18v3h-18Z" fill="#89d4ff"/>
+      <path d="M128 84q17-13 32-19l12-9 12-2q10-15 30-9l15 5 10 10q13 2 18 9 18 4 27 0v15Z" fill="#0e3356" stroke="#4280a7"/>
+      <g stroke-linejoin="round">
+        <path d="M183 61V51l6-4 6 4v10m4 1V51h10v11m6-2V49h8v11m6 9V58h9v11" fill="#4b8cbb"/>
+        <path d="M142 81v-7h12v-6h11v-6h10v11h14v11m19-15V58h13v9h5v16h-11V69Zm29 14V65h12v9h12v10" fill="#205988"/>
+        <path d="M171 69v-9h9v9m13-1V56h11v12m17 0V57l5-3 5 3v11m-76 15v-7h12v7m14 0V70h12v13m36-1V71h8v11" fill="#54b5c5"/>
+        <path d="M167 83v-8h7v-9h11v17m13 0V70h13v13m51-1V72h9v10" fill="#528add"/>
+      </g>
+      <path d="M187 54h3m12 0h3m-30 9h2m20-3h3m12 2h4m8-3h3m-67 13h2m16-2h3m6 6h2m14 0h4m8-4h2m14 5h2m8-7h3m7 8h3M82 74h5m18 4h7m13-12h3m11 10h2" fill="none" stroke="#ffe2a7" stroke-width="2" stroke-linecap="round"/>
+      <path d="M0 84h284" stroke="#6dc9ef" stroke-width="1.2" opacity=".8"/>
+      <g fill="none" stroke-linecap="round" stroke-width="1.5">
+        <path d="M27 89h37m-24 5h19m23-4h43m34 5h22m24-1h23m-16-5h47m-144 8h21" stroke="#59bbef" opacity=".55"/>
+        <path d="M51 90h20m27 4h11m52-5h33m-14 3h8m18-3h9m23 5h10" stroke="#a6fff1" opacity=".72"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(23 27)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="28" cy="28" r="27" stroke="#5689c5" stroke-width="1.2" fill="#143463"/>
+    <path d="m10 24 18-9 18 9-18 9Z" fill="#204a80" stroke="#d8f1ff" stroke-width="2.3"/>
+    <path d="M17 28v9q11 8 22 0v-9" fill="none" stroke="#d8f1ff" stroke-width="2.3"/>
+    <path d="M28 24h17v12" fill="none" stroke="#78d7ff" stroke-width="2"/>
+    <circle cx="45" cy="37" r="2.3" fill="#78d7ff"/>
+  </g>
+  <text class="name" x="94" y="49">Ingeniero en Sistemas de Información</text>
+  <g transform="translate(93 61)" stroke="#80d7ff" stroke-width="1.7" fill="none">
+    <path d="M15 7.5C15 12 8.5 18 8.5 18S2 12 2 7.5a6.5 6.5 0 0 1 13 0Z"/>
+    <circle cx="8.5" cy="7.5" r="2.4"/>
+  </g>
+  <text class="location" x="118" y="76">Guayaquil, Ecuador</text>
+  <path class="divider" d="M257.5 126v78m257-78v78" fill="none"/>
+  <g transform="translate(20 123)">
+    <g class="blue">
+      <rect width="36" height="36" rx="11" fill="currentColor" fill-opacity=".12"/>
+      <g transform="translate(6.1 6.1) scale(.85)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="24" height="18" rx="3"/>
+        <path d="M2 9h24M6 6.5h.1m3.4 0h.1M10 13l-3 2.5 3 2.5m8-5 3 2.5-3 2.5m-3-6-2 7"/>
+      </g>
+    </g>
+    <text class="heading" x="46" y="24">Desarrollo full stack</text>
+    <text class="summary" x="0" y="59">Creo aplicaciones empresariales</text>
+    <text class="summary" x="0" y="80">con Java, Spring Boot y Angular.</text>
+  </g>
+  <g transform="translate(277 123)">
+    <g class="violet">
+      <rect width="36" height="36" rx="11" fill="currentColor" fill-opacity=".12"/>
+      <g transform="translate(6.1 6.1) scale(.85)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="14" cy="6" rx="10" ry="4"/>
+        <path d="M4 6v16c0 2.2 4.5 4 10 4s10-1.8 10-4V6M4 14c0 2.2 4.5 4 10 4s10-1.8 10-4M9 13h.1M9 21h.1"/>
+      </g>
+    </g>
+    <text class="heading" x="46" y="24">Datos e integración</text>
+    <text class="summary" x="0" y="59">Integro APIs REST y trabajo</text>
+    <text class="summary" x="0" y="80">con Oracle y MongoDB.</text>
+  </g>
+  <g transform="translate(534 123)">
+    <g class="mint">
+      <rect width="36" height="36" rx="11" fill="currentColor" fill-opacity=".12"/>
+      <g transform="translate(6.1 6.1) scale(.85)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="6" cy="6" r="4"/>
+        <circle cx="6" cy="22" r="4"/>
+        <path d="M6 10v8m0-1c0-5 5-6 9-6"/>
+        <circle cx="20" cy="11" r="6.5"/>
+        <path d="m17 11 2 2 4-4"/>
+      </g>
+    </g>
+    <text class="heading" x="46" y="24">DevOps</text>
+    <text class="summary" x="0" y="59">Automatizo despliegues con</text>
+    <text class="summary" x="0" y="80">Jenkins y OpenShift.</text>
+  </g>
+</svg>
