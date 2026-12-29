@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="./assets/profile-banner.png" width="100%" alt="José Carlos Cusme Montenegro · Full Stack &amp; DevOps">
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.png">
+  <img src="./assets/profile-banner.svg" width="100%" alt="José Carlos Cusme Montenegro · Full Stack &amp; DevOps">
+</picture>
 
 <p align="center">
   <a href="https://cusmegoat.github.io/"><img src="./assets/links/portafolio.svg" alt="Portafolio" width="232" height="56"></a>
